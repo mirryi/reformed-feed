@@ -50,28 +50,28 @@
         95
       ],
       "positions": {
-        "canons-of-dort": 12,
-        "95-theses": 12,
-        "puritan-catechism": 10,
-        "first-confession-of-basel": 2,
+        "39-articles": 5,
+        "westminster-larger-catechism": 24,
         "savoy-declaration": 20,
-        "westminster-confession": 21,
-        "1695-baptist-catechism": 14,
         "waldensian-confession": 2,
+        "london-baptist-1689": 20,
+        "scots-confession": 3,
+        "athanasian-creed": 0,
+        "irenaeus-rule-of-faith": 0,
+        "second-helvetic-confession": 35,
+        "heidelberg-catechism": 16,
+        "belgic-confession": 5,
+        "first-confession-of-basel": 2,
+        "95-theses": 12,
+        "1695-baptist-catechism": 14,
+        "westminster-shorter-catechism": 13,
+        "westminster-confession": 21,
+        "puritan-catechism": 10,
+        "canons-of-dort": 12,
         "chalcedonian-definition": 0,
         "nicene-creed": 0,
         "apostles-creed": 0,
-        "london-baptist-1689": 20,
-        "athanasian-creed": 0,
-        "westminster-shorter-catechism": 13,
-        "heidelberg-catechism": 16,
-        "second-helvetic-confession": 34,
-        "scots-confession": 3,
-        "belgic-confession": 5,
-        "chicago-statement": 2,
-        "irenaeus-rule-of-faith": 0,
-        "39-articles": 5,
-        "westminster-larger-catechism": 24
+        "chicago-statement": 2
       },
       "accumulated": [
         13.0,
@@ -83,7 +83,7 @@
         20.0,
         20.0,
         12.0,
-        34.0,
+        35.0,
         5.0,
         3.0,
         2.0,
@@ -97,17 +97,11 @@
         5.0,
         12.0
       ],
-      "turn": 215
+      "turn": 216
     },
-    "last_emitted": "2026-11-29T12:57:44.213785869Z"
+    "last_emitted": "2026-11-30T14:55:14.971855764Z"
   },
   "recent_items": [
-    {
-      "title": "1695 Baptist Catechism Q14",
-      "description": "<div style='white-space: pre-wrap;'>Q14. What are God&#39;s Works of Providence?\n\nA. God&#39;s Works of Providence, are his most Holy, Wise, and Powerful preserving, and governing all his Creatures, and all their Actions.</div><hr/><div style='white-space: pre-wrap; color: #666;'>Scripture References:\n[1] Ps.145.17\n[2] Ps.104.24, Isa.28.29\n[3] Heb.1.3\n[4] Ps.103.19, Matt.10.29-Matt.10.31</div>",
-      "guid": "1695-baptist-catechism:q14",
-      "pub_date": "2026-11-20T12:30:38.786301675Z"
-    },
     {
       "title": "Westminster Confession of Faith Ch.3 Sec.8",
       "description": "<div style='white-space: pre-wrap;'>Chapter 3: Of God&#39;s Eternal Decree\nSection 8\n\nThe doctrine of this high mystery of predestination is to be handled with special prudence and care,[1] that men attending the will of God revealed in his Word, and yielding obedience thereunto, may, from the certainty of their effectual vocation, be assured of their eternal election.[2] So shall this doctrine afford matter of praise, reverence, and admiration of God;[3] and of humility, diligence, and abundant consolation to all that sincerely obey the gospel.[4]</div><hr/><div style='white-space: pre-wrap; color: #666;'>Scripture References:\n[1] Deut.29.29, Rom.9.20\n[3] Rom.11.33, Eph.1.6\n[2] 2Pet.1.10\n[4] Luke.10.20, Rom.8.33, Rom.11.5-Rom.11.6, Rom.11.20, 2Pet.1.10</div>",
@@ -161,6 +155,12 @@
       "description": "<div style='white-space: pre-wrap;'>Chapter 1: Of Divine Predestination\nSection A12\n\nThe elect in due time, though in various degrees and in different measures, attain the assurance of this their eternal and unchangeable election, not by inquisitively prying into the secret and deep things of God, but by observing in themselves, with a spiritual joy and holy pleasure, the infallible fruits of election pointed out in the Word of God - such as a true faith in Christ, filial fear, a godly sorrow for sin, a hungering and thirsting after righteousness, etc.</div>",
       "guid": "canons-of-dort:ch1:secA12",
       "pub_date": "2026-11-29T12:57:44.214007224Z"
+    },
+    {
+      "title": "Second Helvetic Confession Ch.8 Sec.1",
+      "description": "<div style='white-space: pre-wrap;'>Chapter 8: Of Man&#39;s Fall, Sin and the Cause of Sin\nSection 1\n\nTHE FALL OF MAN\n\nIn the beginning, man was made according to the image of God, in righteousness and true holiness, good and upright. But when at the instigation of the serpent and by his own fault he abandoned goodness and righteousness, he became subject to sin, death and various calamities. And what he became by the fall, that is, subject to sin, death and various calamities, so are all those who have descended from him.</div>",
+      "guid": "second-helvetic-confession:ch8:sec1",
+      "pub_date": "2026-11-30T14:55:14.972073257Z"
     }
   ]
 }
