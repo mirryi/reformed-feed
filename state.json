@@ -50,32 +50,32 @@
         95
       ],
       "positions": {
-        "belgic-confession": 5,
-        "chalcedonian-definition": 0,
-        "first-confession-of-basel": 2,
-        "athanasian-creed": 0,
-        "95-theses": 12,
-        "london-baptist-1689": 20,
-        "scots-confession": 3,
-        "apostles-creed": 0,
-        "canons-of-dort": 12,
-        "irenaeus-rule-of-faith": 0,
-        "waldensian-confession": 2,
-        "westminster-larger-catechism": 24,
-        "39-articles": 5,
-        "chicago-statement": 2,
-        "westminster-shorter-catechism": 13,
-        "westminster-confession": 22,
         "1695-baptist-catechism": 14,
-        "second-helvetic-confession": 35,
-        "puritan-catechism": 10,
         "nicene-creed": 0,
+        "canons-of-dort": 12,
+        "waldensian-confession": 2,
+        "puritan-catechism": 10,
+        "westminster-confession": 22,
+        "london-baptist-1689": 20,
+        "westminster-larger-catechism": 25,
+        "apostles-creed": 0,
+        "39-articles": 5,
+        "first-confession-of-basel": 2,
+        "chicago-statement": 2,
+        "scots-confession": 3,
+        "belgic-confession": 5,
+        "second-helvetic-confession": 35,
+        "heidelberg-catechism": 16,
+        "athanasian-creed": 0,
         "savoy-declaration": 20,
-        "heidelberg-catechism": 16
+        "irenaeus-rule-of-faith": 0,
+        "chalcedonian-definition": 0,
+        "95-theses": 12,
+        "westminster-shorter-catechism": 13
       },
       "accumulated": [
         13.0,
-        24.0,
+        25.0,
         16.0,
         14.0,
         10.0,
@@ -97,17 +97,11 @@
         5.0,
         12.0
       ],
-      "turn": 217
+      "turn": 218
     },
-    "last_emitted": "2026-12-01T22:15:12.165576172Z"
+    "last_emitted": "2026-12-04T04:58:48.927124125Z"
   },
   "recent_items": [
-    {
-      "title": "Westminster Larger Catechism Q24",
-      "description": "<div style='white-space: pre-wrap;'>Q24. What is sin?\n\nA. Sin is any want of conformity unto, or transgression of, any law of God, given as a rule to the reasonable creature.</div><hr/><div style='white-space: pre-wrap; color: #666;'>Scripture References:\n[1] 1John.3.4, Gal.3.10,Gal.3.12</div>",
-      "guid": "westminster-larger-catechism:q24",
-      "pub_date": "2026-11-22T12:17:20.924125269Z"
-    },
     {
       "title": "Heidelberg Catechism Q16",
       "description": "<div style='white-space: pre-wrap;'>Q16. Why must He be a true and righteous man?\n\nA. He must be a true man because the justice of God requires that the same human nature which has sinned should pay for sin. He must be a righteous man because one who himself is a sinner cannot pay for others.</div><hr/><div style='white-space: pre-wrap; color: #666;'>Scripture References:\n[1] Rom.5.12,Rom.5.15, 1Cor.15.21, Heb.2.14-Heb.2.16\n[2] Heb.7.26-Heb.7.27, 1Pet.3.18</div>",
@@ -161,6 +155,12 @@
       "description": "<div style='white-space: pre-wrap;'>Chapter 4: Of Creation\nSection 1\n\nIt pleased God the Father, Son, and Holy Ghost,[1] for the manifestation of the glory of his eternal power, wisdom, and goodness,[2] in the beginning, to create or make of nothing the world, and all things therein, whether visible or invisible, in the space of six days, and all very good.[3]</div><hr/><div style='white-space: pre-wrap; color: #666;'>Scripture References:\n[1] Gen.1.2, Job.26.13, Job.33.4, John.1.2-John.1.3, Heb.1.2\n[3] Gen.1, Acts.17.24, Col.1.16, Heb.11.3\n[2] Ps.33.5-Ps.33.6, Ps.104.24, Jer.10.12, Rom.1.20</div>",
       "guid": "westminster-confession:ch4:sec1",
       "pub_date": "2026-12-01T22:15:12.165799178Z"
+    },
+    {
+      "title": "Westminster Larger Catechism Q25",
+      "description": "<div style='white-space: pre-wrap;'>Q25. Wherein consists the sinfulness of that estate whereinto man fell?\n\nA. The sinfulness of that estate whereinto man fell, consisteth in the guilt of Adam&#39;s first sin, the want of that righteousness wherein he was created, and the corruption of his nature, whereby he is utterly indisposed, disabled, and made opposite unto all that is spiritually good, and wholly inclined to all evil, and that continually; which is commonly called Original Sin, and from which do proceed all actual transgressions.</div><hr/><div style='white-space: pre-wrap; color: #666;'>Scripture References:\n[1] Rom.5.12,Rom.5.19\n[2] Rom.3.10-Rom.3.19, Rom.5.6, Rom.8.7-Rom.8.8, Eph.2.1-Eph.2.3, Gen.6.5\n[3] Jas.1.14-Jas.1.15, Matt.15.19</div>",
+      "guid": "westminster-larger-catechism:q25",
+      "pub_date": "2026-12-04T04:58:48.927370411Z"
     }
   ]
 }
