@@ -50,31 +50,31 @@
         95
       ],
       "positions": {
-        "1695-baptist-catechism": 14,
-        "nicene-creed": 0,
-        "canons-of-dort": 12,
-        "waldensian-confession": 2,
-        "puritan-catechism": 10,
         "westminster-confession": 22,
-        "london-baptist-1689": 20,
-        "westminster-larger-catechism": 25,
-        "apostles-creed": 0,
-        "39-articles": 5,
-        "first-confession-of-basel": 2,
-        "chicago-statement": 2,
-        "scots-confession": 3,
-        "belgic-confession": 5,
-        "second-helvetic-confession": 35,
-        "heidelberg-catechism": 16,
-        "athanasian-creed": 0,
+        "1695-baptist-catechism": 14,
         "savoy-declaration": 20,
-        "irenaeus-rule-of-faith": 0,
-        "chalcedonian-definition": 0,
+        "chicago-statement": 2,
+        "nicene-creed": 0,
+        "waldensian-confession": 2,
+        "london-baptist-1689": 20,
+        "second-helvetic-confession": 35,
+        "scots-confession": 3,
+        "heidelberg-catechism": 16,
         "95-theses": 12,
-        "westminster-shorter-catechism": 13
+        "first-confession-of-basel": 2,
+        "canons-of-dort": 12,
+        "westminster-larger-catechism": 25,
+        "39-articles": 5,
+        "chalcedonian-definition": 0,
+        "belgic-confession": 5,
+        "apostles-creed": 0,
+        "athanasian-creed": 0,
+        "irenaeus-rule-of-faith": 0,
+        "westminster-shorter-catechism": 14,
+        "puritan-catechism": 10
       },
       "accumulated": [
-        13.0,
+        14.0,
         25.0,
         16.0,
         14.0,
@@ -97,17 +97,11 @@
         5.0,
         12.0
       ],
-      "turn": 218
+      "turn": 219
     },
-    "last_emitted": "2026-12-04T04:58:48.927124125Z"
+    "last_emitted": "2026-12-05T12:57:00.318021183Z"
   },
   "recent_items": [
-    {
-      "title": "Heidelberg Catechism Q16",
-      "description": "<div style='white-space: pre-wrap;'>Q16. Why must He be a true and righteous man?\n\nA. He must be a true man because the justice of God requires that the same human nature which has sinned should pay for sin. He must be a righteous man because one who himself is a sinner cannot pay for others.</div><hr/><div style='white-space: pre-wrap; color: #666;'>Scripture References:\n[1] Rom.5.12,Rom.5.15, 1Cor.15.21, Heb.2.14-Heb.2.16\n[2] Heb.7.26-Heb.7.27, 1Pet.3.18</div>",
-      "guid": "heidelberg-catechism:q16",
-      "pub_date": "2026-11-23T14:02:26.052601907Z"
-    },
     {
       "title": "Second Helvetic Confession Ch.7 Sec.5",
       "description": "<div style='white-space: pre-wrap;'>Chapter 7: Of The Creation of All Things: Of Angels, the Devil, and Man\nSection 5\n\nTHE SECTS\n\nWe condemn all who ridicule or by subtle arguments cast doubt upon the immortality of the soul, or who say that the soul sleeps or is a part of God. In short, we condemn all opinions of all men, however many, that depart from what has been delivered unto us by the Holy Scriptures in the Apostolic Church of Christ concerning creation, angels, and demons, and man.</div>",
@@ -161,6 +155,12 @@
       "description": "<div style='white-space: pre-wrap;'>Q25. Wherein consists the sinfulness of that estate whereinto man fell?\n\nA. The sinfulness of that estate whereinto man fell, consisteth in the guilt of Adam&#39;s first sin, the want of that righteousness wherein he was created, and the corruption of his nature, whereby he is utterly indisposed, disabled, and made opposite unto all that is spiritually good, and wholly inclined to all evil, and that continually; which is commonly called Original Sin, and from which do proceed all actual transgressions.</div><hr/><div style='white-space: pre-wrap; color: #666;'>Scripture References:\n[1] Rom.5.12,Rom.5.19\n[2] Rom.3.10-Rom.3.19, Rom.5.6, Rom.8.7-Rom.8.8, Eph.2.1-Eph.2.3, Gen.6.5\n[3] Jas.1.14-Jas.1.15, Matt.15.19</div>",
       "guid": "westminster-larger-catechism:q25",
       "pub_date": "2026-12-04T04:58:48.927370411Z"
+    },
+    {
+      "title": "Westminster Shorter Catechism Q14",
+      "description": "<div style='white-space: pre-wrap;'>Q14. What is sin?\n\nA. Sin is any want of conformity unto, or transgression of, the law of God.</div>",
+      "guid": "westminster-shorter-catechism:q14",
+      "pub_date": "2026-12-05T12:57:00.318264961Z"
     }
   ]
 }
