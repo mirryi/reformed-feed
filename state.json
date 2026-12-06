@@ -50,34 +50,34 @@
         95
       ],
       "positions": {
-        "westminster-confession": 22,
-        "1695-baptist-catechism": 14,
-        "savoy-declaration": 20,
-        "chicago-statement": 2,
-        "nicene-creed": 0,
-        "waldensian-confession": 2,
-        "london-baptist-1689": 20,
-        "second-helvetic-confession": 35,
-        "scots-confession": 3,
-        "heidelberg-catechism": 16,
-        "95-theses": 12,
-        "first-confession-of-basel": 2,
-        "canons-of-dort": 12,
-        "westminster-larger-catechism": 25,
-        "39-articles": 5,
-        "chalcedonian-definition": 0,
-        "belgic-confession": 5,
-        "apostles-creed": 0,
-        "athanasian-creed": 0,
-        "irenaeus-rule-of-faith": 0,
         "westminster-shorter-catechism": 14,
+        "westminster-confession": 22,
+        "second-helvetic-confession": 35,
+        "chicago-statement": 2,
+        "heidelberg-catechism": 16,
+        "belgic-confession": 5,
+        "london-baptist-1689": 20,
+        "waldensian-confession": 2,
+        "nicene-creed": 0,
+        "savoy-declaration": 20,
+        "apostles-creed": 0,
+        "39-articles": 5,
+        "first-confession-of-basel": 2,
+        "scots-confession": 3,
+        "irenaeus-rule-of-faith": 0,
+        "chalcedonian-definition": 0,
+        "1695-baptist-catechism": 15,
+        "athanasian-creed": 0,
+        "95-theses": 12,
+        "westminster-larger-catechism": 25,
+        "canons-of-dort": 12,
         "puritan-catechism": 10
       },
       "accumulated": [
         14.0,
         25.0,
         16.0,
-        14.0,
+        15.0,
         10.0,
         22.0,
         20.0,
@@ -97,17 +97,11 @@
         5.0,
         12.0
       ],
-      "turn": 219
+      "turn": 220
     },
-    "last_emitted": "2026-12-05T12:57:00.318021183Z"
+    "last_emitted": "2026-12-06T12:54:04.744305243Z"
   },
   "recent_items": [
-    {
-      "title": "Second Helvetic Confession Ch.7 Sec.5",
-      "description": "<div style='white-space: pre-wrap;'>Chapter 7: Of The Creation of All Things: Of Angels, the Devil, and Man\nSection 5\n\nTHE SECTS\n\nWe condemn all who ridicule or by subtle arguments cast doubt upon the immortality of the soul, or who say that the soul sleeps or is a part of God. In short, we condemn all opinions of all men, however many, that depart from what has been delivered unto us by the Holy Scriptures in the Apostolic Church of Christ concerning creation, angels, and demons, and man.</div>",
-      "guid": "second-helvetic-confession:ch7:sec5",
-      "pub_date": "2026-11-24T14:33:40.924515011Z"
-    },
     {
       "title": "Martin Luther's 95 theses Thesis 12",
       "description": "<div style='white-space: pre-wrap;'>Thesis 12\n\nIn former times canonical penalties were imposed, not after, but before absolution, as tests of true contrition.</div>",
@@ -161,6 +155,12 @@
       "description": "<div style='white-space: pre-wrap;'>Q14. What is sin?\n\nA. Sin is any want of conformity unto, or transgression of, the law of God.</div>",
       "guid": "westminster-shorter-catechism:q14",
       "pub_date": "2026-12-05T12:57:00.318264961Z"
+    },
+    {
+      "title": "1695 Baptist Catechism Q15",
+      "description": "<div style='white-space: pre-wrap;'>Q15. What special Act of Providence did God exercise towards Man in the Estate wherein he was created?\n\nA. When God had created Man, he entered into a Covenant of Life with him, upon Condition of perfect Obedience: forbidding him to eat of the Tree of the Knowledge of Good and Evil, upon pain of Death.</div><hr/><div style='white-space: pre-wrap; color: #666;'>Scripture References:\n[1] Gal.3.12, Gen.2.17</div>",
+      "guid": "1695-baptist-catechism:q15",
+      "pub_date": "2026-12-06T12:54:04.744535825Z"
     }
   ]
 }
