@@ -50,28 +50,28 @@
         95
       ],
       "positions": {
-        "westminster-larger-catechism": 25,
-        "belgic-confession": 5,
-        "second-helvetic-confession": 35,
-        "savoy-declaration": 20,
+        "first-confession-of-basel": 2,
         "39-articles": 5,
-        "95-theses": 12,
-        "chalcedonian-definition": 0,
+        "second-helvetic-confession": 36,
+        "belgic-confession": 5,
+        "puritan-catechism": 11,
         "irenaeus-rule-of-faith": 0,
-        "westminster-confession": 22,
+        "westminster-shorter-catechism": 14,
+        "95-theses": 12,
+        "westminster-larger-catechism": 25,
+        "chalcedonian-definition": 0,
         "scots-confession": 3,
         "nicene-creed": 0,
-        "apostles-creed": 0,
-        "chicago-statement": 2,
-        "first-confession-of-basel": 2,
-        "westminster-shorter-catechism": 14,
-        "puritan-catechism": 11,
-        "heidelberg-catechism": 16,
         "1695-baptist-catechism": 15,
-        "athanasian-creed": 0,
         "canons-of-dort": 12,
+        "chicago-statement": 2,
+        "london-baptist-1689": 20,
+        "westminster-confession": 22,
+        "apostles-creed": 0,
+        "athanasian-creed": 0,
         "waldensian-confession": 2,
-        "london-baptist-1689": 20
+        "heidelberg-catechism": 16,
+        "savoy-declaration": 20
       },
       "accumulated": [
         14.0,
@@ -83,7 +83,7 @@
         20.0,
         20.0,
         12.0,
-        35.0,
+        36.0,
         5.0,
         3.0,
         2.0,
@@ -97,17 +97,11 @@
         5.0,
         12.0
       ],
-      "turn": 221
+      "turn": 222
     },
-    "last_emitted": "2026-12-07T14:42:29.393248626Z"
+    "last_emitted": "2026-12-08T15:11:24.002528261Z"
   },
   "recent_items": [
-    {
-      "title": "London Baptist Confession of 1689 Ch.3 Sec.7",
-      "description": "<div style='white-space: pre-wrap;'>Chapter 3: Of God&#39;s Decree\nSection 7\n\nThe Doctrine of this high mystery of predestination, is to be handled with special prudence, and care; that men attending the will of God revealed in his word, and yeilding obedience thereunto, may from the certainty of their effectual vocation, be assured of their eternal election; so shall this doctrine afford matter of praise, reverence, and admiration of God, and of humility, diligence, and abundant consolation, to all that sincerely obey the Gospel.</div>",
-      "guid": "london-baptist-1689:ch3:sec7",
-      "pub_date": "2026-11-26T13:33:26.674559280Z"
-    },
     {
       "title": "Belgic Confession Art.5",
       "description": "<div style='white-space: pre-wrap;'>Article 5: The Authority of Scripture\n\nWe receive all these books and these only as holy and canonical, for the regulating, founding, and establishing of our faith. And we believe without a doubt all things contained in them- not so much because the church receives and approves them as such but above all because the Holy Spirit testifies in our hearts that they are from God, and also because they prove themselves to be from God. For even the blind themselves are able to see that the things predicted in them do happen.</div>",
@@ -161,6 +155,12 @@
       "description": "<div style='white-space: pre-wrap;'>Q11. What are God&#39;s works of providence?\n\nA. God&#39;s works of providence are his most holy, wise, and powerful preserving and governing all his creatures, and all their actions.</div><hr/><div style='white-space: pre-wrap; color: #666;'>Scripture References:\n[1] Ps.145.17\n[2] Isa.28.29\n[3] Heb.1.3\n[4] Ps.103.19, Matt.10.29</div>",
       "guid": "puritan-catechism:q11",
       "pub_date": "2026-12-07T14:42:29.393501602Z"
+    },
+    {
+      "title": "Second Helvetic Confession Ch.8 Sec.2",
+      "description": "<div style='white-space: pre-wrap;'>Chapter 8: Of Man&#39;s Fall, Sin and the Cause of Sin\nSection 2\n\nSIN\n\nBy sin we understand that innate corruption of man which has been derived or propagated in us all from our first parents, by which we, immersed in perverse desires and averse to all good, are inclined to all evil. Full of all wickedness, distrust, contempt and hatred of God, we are unable to do or even to think anything good of ourselves. Moreover, even as we grow older, so by wicked thoughts, words and deeds committed against God&#39;s law, we bring forth corrupt fruit worthy of an evil tree (Matt. 12:33 ff.). For this reason by our own deserts, being subject to the wrath of God, we are liable to just punishment, so that all of us would have been cast away by God if Christ, the Deliverer, had not brought us back.</div>",
+      "guid": "second-helvetic-confession:ch8:sec2",
+      "pub_date": "2026-12-08T15:11:24.002764836Z"
     }
   ]
 }
