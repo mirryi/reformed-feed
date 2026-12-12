@@ -50,32 +50,32 @@
         95
       ],
       "positions": {
-        "westminster-confession": 22,
-        "savoy-declaration": 21,
-        "apostles-creed": 0,
-        "puritan-catechism": 11,
+        "first-confession-of-basel": 2,
         "95-theses": 12,
-        "waldensian-confession": 2,
-        "irenaeus-rule-of-faith": 0,
+        "1695-baptist-catechism": 15,
+        "westminster-confession": 22,
+        "chicago-statement": 2,
         "westminster-shorter-catechism": 14,
+        "puritan-catechism": 11,
+        "belgic-confession": 5,
+        "irenaeus-rule-of-faith": 0,
         "nicene-creed": 0,
         "london-baptist-1689": 21,
-        "first-confession-of-basel": 2,
-        "belgic-confession": 5,
         "heidelberg-catechism": 17,
-        "chicago-statement": 2,
-        "chalcedonian-definition": 0,
-        "athanasian-creed": 0,
         "39-articles": 5,
         "scots-confession": 3,
-        "westminster-larger-catechism": 25,
+        "apostles-creed": 0,
+        "athanasian-creed": 0,
+        "chalcedonian-definition": 0,
+        "savoy-declaration": 21,
+        "westminster-larger-catechism": 26,
+        "waldensian-confession": 2,
         "second-helvetic-confession": 36,
-        "canons-of-dort": 12,
-        "1695-baptist-catechism": 15
+        "canons-of-dort": 12
       },
       "accumulated": [
         14.0,
-        25.0,
+        26.0,
         17.0,
         15.0,
         11.0,
@@ -97,17 +97,11 @@
         5.0,
         12.0
       ],
-      "turn": 225
+      "turn": 226
     },
-    "last_emitted": "2026-12-11T20:28:26.454037958Z"
+    "last_emitted": "2026-12-12T19:18:00.926438613Z"
   },
   "recent_items": [
-    {
-      "title": "Second Helvetic Confession Ch.8 Sec.1",
-      "description": "<div style='white-space: pre-wrap;'>Chapter 8: Of Man&#39;s Fall, Sin and the Cause of Sin\nSection 1\n\nTHE FALL OF MAN\n\nIn the beginning, man was made according to the image of God, in righteousness and true holiness, good and upright. But when at the instigation of the serpent and by his own fault he abandoned goodness and righteousness, he became subject to sin, death and various calamities. And what he became by the fall, that is, subject to sin, death and various calamities, so are all those who have descended from him.</div>",
-      "guid": "second-helvetic-confession:ch8:sec1",
-      "pub_date": "2026-11-30T14:55:14.972073257Z"
-    },
     {
       "title": "Westminster Confession of Faith Ch.4 Sec.1",
       "description": "<div style='white-space: pre-wrap;'>Chapter 4: Of Creation\nSection 1\n\nIt pleased God the Father, Son, and Holy Ghost,[1] for the manifestation of the glory of his eternal power, wisdom, and goodness,[2] in the beginning, to create or make of nothing the world, and all things therein, whether visible or invisible, in the space of six days, and all very good.[3]</div><hr/><div style='white-space: pre-wrap; color: #666;'>Scripture References:\n[1] Gen.1.2, Job.26.13, Job.33.4, John.1.2-John.1.3, Heb.1.2\n[3] Gen.1, Acts.17.24, Col.1.16, Heb.11.3\n[2] Ps.33.5-Ps.33.6, Ps.104.24, Jer.10.12, Rom.1.20</div>",
@@ -161,6 +155,12 @@
       "description": "<div style='white-space: pre-wrap;'>Chapter 3: Of God&#39;s Eternal Decree\nSection 8\n\nThe doctrine of this high mystery of predestination is to be handled with special prudence and care, that men attending the will of God revealed in his Word, and yielding obedience thereunto, may, from the certainty of their effectual vocation, be assured of their eternal election. So shall this doctrine afford matter of praise, reverence, and admiration of God; and of humility, diligence, and abundant consolation to all that sincerely obey the gospel.</div>",
       "guid": "savoy-declaration:ch3:sec8",
       "pub_date": "2026-12-11T20:28:26.454290474Z"
+    },
+    {
+      "title": "Westminster Larger Catechism Q26",
+      "description": "<div style='white-space: pre-wrap;'>Q26. How is original sin conveyed from our first parents unto their posterity?\n\nA. Original sin is conveyed from our first parents unto their posterity by natural generation, so as all that proceed from them in that way are conceived and born in sin.</div><hr/><div style='white-space: pre-wrap; color: #666;'>Scripture References:\n[1] Ps.51.5, Job.14.4, Job.15.14, John.3.6</div>",
+      "guid": "westminster-larger-catechism:q26",
+      "pub_date": "2026-12-12T19:18:00.926713831Z"
     }
   ]
 }
