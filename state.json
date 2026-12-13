@@ -50,28 +50,28 @@
         95
       ],
       "positions": {
-        "first-confession-of-basel": 2,
-        "95-theses": 12,
-        "1695-baptist-catechism": 15,
-        "westminster-confession": 22,
-        "chicago-statement": 2,
-        "westminster-shorter-catechism": 14,
-        "puritan-catechism": 11,
-        "belgic-confession": 5,
-        "irenaeus-rule-of-faith": 0,
-        "nicene-creed": 0,
-        "london-baptist-1689": 21,
-        "heidelberg-catechism": 17,
-        "39-articles": 5,
-        "scots-confession": 3,
-        "apostles-creed": 0,
-        "athanasian-creed": 0,
-        "chalcedonian-definition": 0,
-        "savoy-declaration": 21,
+        "chicago-statement": 3,
         "westminster-larger-catechism": 26,
+        "westminster-confession": 22,
         "waldensian-confession": 2,
         "second-helvetic-confession": 36,
-        "canons-of-dort": 12
+        "nicene-creed": 0,
+        "scots-confession": 3,
+        "athanasian-creed": 0,
+        "irenaeus-rule-of-faith": 0,
+        "first-confession-of-basel": 2,
+        "95-theses": 12,
+        "heidelberg-catechism": 17,
+        "chalcedonian-definition": 0,
+        "savoy-declaration": 21,
+        "canons-of-dort": 12,
+        "westminster-shorter-catechism": 14,
+        "london-baptist-1689": 21,
+        "puritan-catechism": 11,
+        "39-articles": 5,
+        "1695-baptist-catechism": 15,
+        "apostles-creed": 0,
+        "belgic-confession": 5
       },
       "accumulated": [
         14.0,
@@ -88,7 +88,7 @@
         3.0,
         2.0,
         2.0,
-        2.0,
+        3.0,
         0.0,
         0.0,
         0.0,
@@ -97,17 +97,11 @@
         5.0,
         12.0
       ],
-      "turn": 226
+      "turn": 227
     },
-    "last_emitted": "2026-12-12T19:18:00.926438613Z"
+    "last_emitted": "2026-12-13T18:50:52.508421857Z"
   },
   "recent_items": [
-    {
-      "title": "Westminster Confession of Faith Ch.4 Sec.1",
-      "description": "<div style='white-space: pre-wrap;'>Chapter 4: Of Creation\nSection 1\n\nIt pleased God the Father, Son, and Holy Ghost,[1] for the manifestation of the glory of his eternal power, wisdom, and goodness,[2] in the beginning, to create or make of nothing the world, and all things therein, whether visible or invisible, in the space of six days, and all very good.[3]</div><hr/><div style='white-space: pre-wrap; color: #666;'>Scripture References:\n[1] Gen.1.2, Job.26.13, Job.33.4, John.1.2-John.1.3, Heb.1.2\n[3] Gen.1, Acts.17.24, Col.1.16, Heb.11.3\n[2] Ps.33.5-Ps.33.6, Ps.104.24, Jer.10.12, Rom.1.20</div>",
-      "guid": "westminster-confession:ch4:sec1",
-      "pub_date": "2026-12-01T22:15:12.165799178Z"
-    },
     {
       "title": "Westminster Larger Catechism Q25",
       "description": "<div style='white-space: pre-wrap;'>Q25. Wherein consists the sinfulness of that estate whereinto man fell?\n\nA. The sinfulness of that estate whereinto man fell, consisteth in the guilt of Adam&#39;s first sin, the want of that righteousness wherein he was created, and the corruption of his nature, whereby he is utterly indisposed, disabled, and made opposite unto all that is spiritually good, and wholly inclined to all evil, and that continually; which is commonly called Original Sin, and from which do proceed all actual transgressions.</div><hr/><div style='white-space: pre-wrap; color: #666;'>Scripture References:\n[1] Rom.5.12,Rom.5.19\n[2] Rom.3.10-Rom.3.19, Rom.5.6, Rom.8.7-Rom.8.8, Eph.2.1-Eph.2.3, Gen.6.5\n[3] Jas.1.14-Jas.1.15, Matt.15.19</div>",
@@ -161,6 +155,12 @@
       "description": "<div style='white-space: pre-wrap;'>Q26. How is original sin conveyed from our first parents unto their posterity?\n\nA. Original sin is conveyed from our first parents unto their posterity by natural generation, so as all that proceed from them in that way are conceived and born in sin.</div><hr/><div style='white-space: pre-wrap; color: #666;'>Scripture References:\n[1] Ps.51.5, Job.14.4, Job.15.14, John.3.6</div>",
       "guid": "westminster-larger-catechism:q26",
       "pub_date": "2026-12-12T19:18:00.926713831Z"
+    },
+    {
+      "title": "Chicago Statement on Biblical Inerrancy Art.3",
+      "description": "<div style='white-space: pre-wrap;'>Article 3: Article III\n\nWE AFFIRM that the written Word in its entirety is revelation given by God.\n\nWE DENY that the Bible is merely a witness to revelation, or only becomes revelation in encounter, or depends on the responses of men for its validity.</div>",
+      "guid": "chicago-statement:art3",
+      "pub_date": "2026-12-13T18:50:52.508800257Z"
     }
   ]
 }
