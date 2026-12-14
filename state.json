@@ -50,28 +50,28 @@
         95
       ],
       "positions": {
-        "chicago-statement": 3,
-        "westminster-larger-catechism": 26,
-        "westminster-confession": 22,
-        "waldensian-confession": 2,
-        "second-helvetic-confession": 36,
-        "nicene-creed": 0,
-        "scots-confession": 3,
-        "athanasian-creed": 0,
+        "westminster-confession": 23,
         "irenaeus-rule-of-faith": 0,
-        "first-confession-of-basel": 2,
-        "95-theses": 12,
-        "heidelberg-catechism": 17,
-        "chalcedonian-definition": 0,
         "savoy-declaration": 21,
-        "canons-of-dort": 12,
-        "westminster-shorter-catechism": 14,
+        "39-articles": 5,
+        "second-helvetic-confession": 36,
+        "chicago-statement": 3,
         "london-baptist-1689": 21,
         "puritan-catechism": 11,
-        "39-articles": 5,
-        "1695-baptist-catechism": 15,
+        "chalcedonian-definition": 0,
         "apostles-creed": 0,
-        "belgic-confession": 5
+        "athanasian-creed": 0,
+        "1695-baptist-catechism": 15,
+        "belgic-confession": 5,
+        "westminster-larger-catechism": 26,
+        "canons-of-dort": 12,
+        "waldensian-confession": 2,
+        "nicene-creed": 0,
+        "scots-confession": 3,
+        "westminster-shorter-catechism": 14,
+        "first-confession-of-basel": 2,
+        "heidelberg-catechism": 17,
+        "95-theses": 12
       },
       "accumulated": [
         14.0,
@@ -79,7 +79,7 @@
         17.0,
         15.0,
         11.0,
-        22.0,
+        23.0,
         21.0,
         21.0,
         12.0,
@@ -97,17 +97,11 @@
         5.0,
         12.0
       ],
-      "turn": 227
+      "turn": 228
     },
-    "last_emitted": "2026-12-13T18:50:52.508421857Z"
+    "last_emitted": "2026-12-14T20:26:27.590562570Z"
   },
   "recent_items": [
-    {
-      "title": "Westminster Larger Catechism Q25",
-      "description": "<div style='white-space: pre-wrap;'>Q25. Wherein consists the sinfulness of that estate whereinto man fell?\n\nA. The sinfulness of that estate whereinto man fell, consisteth in the guilt of Adam&#39;s first sin, the want of that righteousness wherein he was created, and the corruption of his nature, whereby he is utterly indisposed, disabled, and made opposite unto all that is spiritually good, and wholly inclined to all evil, and that continually; which is commonly called Original Sin, and from which do proceed all actual transgressions.</div><hr/><div style='white-space: pre-wrap; color: #666;'>Scripture References:\n[1] Rom.5.12,Rom.5.19\n[2] Rom.3.10-Rom.3.19, Rom.5.6, Rom.8.7-Rom.8.8, Eph.2.1-Eph.2.3, Gen.6.5\n[3] Jas.1.14-Jas.1.15, Matt.15.19</div>",
-      "guid": "westminster-larger-catechism:q25",
-      "pub_date": "2026-12-04T04:58:48.927370411Z"
-    },
     {
       "title": "Westminster Shorter Catechism Q14",
       "description": "<div style='white-space: pre-wrap;'>Q14. What is sin?\n\nA. Sin is any want of conformity unto, or transgression of, the law of God.</div>",
@@ -161,6 +155,12 @@
       "description": "<div style='white-space: pre-wrap;'>Article 3: Article III\n\nWE AFFIRM that the written Word in its entirety is revelation given by God.\n\nWE DENY that the Bible is merely a witness to revelation, or only becomes revelation in encounter, or depends on the responses of men for its validity.</div>",
       "guid": "chicago-statement:art3",
       "pub_date": "2026-12-13T18:50:52.508800257Z"
+    },
+    {
+      "title": "Westminster Confession of Faith Ch.4 Sec.2",
+      "description": "<div style='white-space: pre-wrap;'>Chapter 4: Of Creation\nSection 2\n\nAfter God had made all other creatures, he created man, male and female,[1] with reasonable and immortal souls,[2] endued with knowledge, righteousness, and true holiness, after his own image,[3] having the law of God written in their hearts,[4] and power to fulfil it;[5] and yet under a possibility of transgressing, being left to the liberty of their own will, which was subject unto change.[6] Beside this law written in their hearts, they received a command not to eat of the tree of the knowledge of good and evil;[7] which while they kept they were happy in their communion with God, and had dominion over the creatures.[8]</div><hr/><div style='white-space: pre-wrap; color: #666;'>Scripture References:\n[1] Gen.1.27\n[3] Gen.1.26, Eph.4.24, Col.3.10\n[2] Gen.2.7, Eccl.12.7, Matt.10.28, Luke.23.43\n[5] Eccl.7.29\n[4] Rom.2.14-Rom.2.15\n[7] Gen.2.17, Gen.3.8-Gen.3.11, Gen.3.23\n[6] Gen.3.6, Eccl.7.29\n[8] Gen.1.26, Gen.1.28</div>",
+      "guid": "westminster-confession:ch4:sec2",
+      "pub_date": "2026-12-14T20:26:27.590809905Z"
     }
   ]
 }
