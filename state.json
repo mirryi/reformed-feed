@@ -50,28 +50,28 @@
         95
       ],
       "positions": {
-        "1695-baptist-catechism": 15,
-        "nicene-creed": 0,
-        "westminster-larger-catechism": 26,
-        "waldensian-confession": 2,
+        "apostles-creed": 0,
         "95-theses": 12,
-        "athanasian-creed": 0,
-        "39-articles": 5,
-        "chicago-statement": 3,
         "first-confession-of-basel": 2,
         "belgic-confession": 5,
+        "second-helvetic-confession": 37,
         "westminster-shorter-catechism": 14,
-        "second-helvetic-confession": 36,
+        "1695-baptist-catechism": 15,
+        "westminster-confession": 23,
+        "westminster-larger-catechism": 26,
+        "waldensian-confession": 2,
         "scots-confession": 3,
-        "canons-of-dort": 12,
-        "savoy-declaration": 21,
-        "london-baptist-1689": 21,
-        "irenaeus-rule-of-faith": 0,
-        "puritan-catechism": 11,
-        "apostles-creed": 0,
         "heidelberg-catechism": 17,
+        "39-articles": 5,
+        "chicago-statement": 3,
+        "savoy-declaration": 21,
         "chalcedonian-definition": 0,
-        "westminster-confession": 23
+        "nicene-creed": 0,
+        "irenaeus-rule-of-faith": 0,
+        "athanasian-creed": 0,
+        "canons-of-dort": 12,
+        "puritan-catechism": 11,
+        "london-baptist-1689": 21
       },
       "accumulated": [
         14.0,
@@ -83,7 +83,7 @@
         21.0,
         21.0,
         12.0,
-        36.0,
+        37.0,
         5.0,
         3.0,
         2.0,
@@ -97,17 +97,11 @@
         5.0,
         12.0
       ],
-      "turn": 228
+      "turn": 229
     },
-    "last_emitted": "2026-12-14T20:26:27.590562570Z"
+    "last_emitted": "2026-12-16T15:05:57.513416504Z"
   },
   "recent_items": [
-    {
-      "title": "Westminster Shorter Catechism Q14",
-      "description": "<div style='white-space: pre-wrap;'>Q14. What is sin?\n\nA. Sin is any want of conformity unto, or transgression of, the law of God.</div>",
-      "guid": "westminster-shorter-catechism:q14",
-      "pub_date": "2026-12-05T12:57:00.318264961Z"
-    },
     {
       "title": "1695 Baptist Catechism Q15",
       "description": "<div style='white-space: pre-wrap;'>Q15. What special Act of Providence did God exercise towards Man in the Estate wherein he was created?\n\nA. When God had created Man, he entered into a Covenant of Life with him, upon Condition of perfect Obedience: forbidding him to eat of the Tree of the Knowledge of Good and Evil, upon pain of Death.</div><hr/><div style='white-space: pre-wrap; color: #666;'>Scripture References:\n[1] Gal.3.12, Gen.2.17</div>",
@@ -161,6 +155,12 @@
       "description": "<div style='white-space: pre-wrap;'>Chapter 4: Of Creation\nSection 2\n\nAfter God had made all other creatures, he created man, male and female,[1] with reasonable and immortal souls,[2] endued with knowledge, righteousness, and true holiness, after his own image,[3] having the law of God written in their hearts,[4] and power to fulfil it;[5] and yet under a possibility of transgressing, being left to the liberty of their own will, which was subject unto change.[6] Beside this law written in their hearts, they received a command not to eat of the tree of the knowledge of good and evil;[7] which while they kept they were happy in their communion with God, and had dominion over the creatures.[8]</div><hr/><div style='white-space: pre-wrap; color: #666;'>Scripture References:\n[1] Gen.1.27\n[3] Gen.1.26, Eph.4.24, Col.3.10\n[2] Gen.2.7, Eccl.12.7, Matt.10.28, Luke.23.43\n[5] Eccl.7.29\n[4] Rom.2.14-Rom.2.15\n[7] Gen.2.17, Gen.3.8-Gen.3.11, Gen.3.23\n[6] Gen.3.6, Eccl.7.29\n[8] Gen.1.26, Gen.1.28</div>",
       "guid": "westminster-confession:ch4:sec2",
       "pub_date": "2026-12-14T20:26:27.590809905Z"
+    },
+    {
+      "title": "Second Helvetic Confession Ch.8 Sec.3",
+      "description": "<div style='white-space: pre-wrap;'>Chapter 8: Of Man&#39;s Fall, Sin and the Cause of Sin\nSection 3\n\nDEATH\n\nBy death we understand not only bodily death, which all of us must once suffer on account of sins, but also eternal punishment due to our sins and corruption. For the apostle says: &quot;We were dead through trespasses and sins...and were by nature children of wrath, like the rest of mankind. But God, who is rich in mercy...even when we were dead through our trespasses, made us alive together with Christ&quot; (Eph. 2:1 ff.) Also: &quot;As sin came into the world through one man and death through sin, and so death spread to all men because all men sinned&quot; (Rom. 5:12).</div>",
+      "guid": "second-helvetic-confession:ch8:sec3",
+      "pub_date": "2026-12-16T15:05:57.513658069Z"
     }
   ]
 }
