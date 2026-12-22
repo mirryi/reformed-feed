@@ -50,28 +50,28 @@
         95
       ],
       "positions": {
-        "westminster-confession": 23,
-        "apostles-creed": 0,
-        "second-helvetic-confession": 37,
-        "irenaeus-rule-of-faith": 0,
-        "95-theses": 13,
-        "1695-baptist-catechism": 15,
-        "athanasian-creed": 0,
-        "first-confession-of-basel": 2,
-        "westminster-shorter-catechism": 14,
-        "nicene-creed": 0,
-        "chicago-statement": 3,
-        "puritan-catechism": 11,
-        "belgic-confession": 5,
-        "westminster-larger-catechism": 26,
-        "39-articles": 5,
         "london-baptist-1689": 22,
+        "waldensian-confession": 2,
+        "athanasian-creed": 0,
+        "canons-of-dort": 13,
+        "chalcedonian-definition": 0,
+        "1695-baptist-catechism": 15,
+        "chicago-statement": 3,
+        "belgic-confession": 5,
+        "39-articles": 5,
+        "first-confession-of-basel": 2,
+        "westminster-larger-catechism": 26,
+        "second-helvetic-confession": 38,
+        "westminster-shorter-catechism": 14,
+        "95-theses": 13,
+        "puritan-catechism": 11,
         "scots-confession": 4,
         "savoy-declaration": 21,
-        "waldensian-confession": 2,
         "heidelberg-catechism": 17,
-        "canons-of-dort": 13,
-        "chalcedonian-definition": 0
+        "apostles-creed": 0,
+        "irenaeus-rule-of-faith": 0,
+        "westminster-confession": 23,
+        "nicene-creed": 0
       },
       "accumulated": [
         14.0,
@@ -83,7 +83,7 @@
         22.0,
         21.0,
         13.0,
-        37.0,
+        38.0,
         5.0,
         4.0,
         2.0,
@@ -97,17 +97,11 @@
         5.0,
         13.0
       ],
-      "turn": 233
+      "turn": 234
     },
-    "last_emitted": "2026-12-21T11:31:27.926233470Z"
+    "last_emitted": "2026-12-22T11:00:08.891202666Z"
   },
   "recent_items": [
-    {
-      "title": "London Baptist Confession of 1689 Ch.4 Sec.1",
-      "description": "<div style='white-space: pre-wrap;'>Chapter 4: Of Creation\nSection 1\n\nIn the beginning it pleased God the Father, Son, and Holy Spirit, for the manifestation of the glory of his eternal power, wisdom, and goodness, to Create or make the world, and all things therein, whether visible or invisible, in the space of six days, and all very good.</div>",
-      "guid": "london-baptist-1689:ch4:sec1",
-      "pub_date": "2026-12-10T19:14:56.884234772Z"
-    },
     {
       "title": "Savoy Declaration Ch.3 Sec.8",
       "description": "<div style='white-space: pre-wrap;'>Chapter 3: Of God&#39;s Eternal Decree\nSection 8\n\nThe doctrine of this high mystery of predestination is to be handled with special prudence and care, that men attending the will of God revealed in his Word, and yielding obedience thereunto, may, from the certainty of their effectual vocation, be assured of their eternal election. So shall this doctrine afford matter of praise, reverence, and admiration of God; and of humility, diligence, and abundant consolation to all that sincerely obey the gospel.</div>",
@@ -161,6 +155,12 @@
       "description": "<div style='white-space: pre-wrap;'>Article 4: Of the Revelation of the Promise\n\nFor this we constantly believe: that God, after the fearful and horrible defection of man from his obedience, did seek Adam again, call upon him, rebuke his sin, convict him of the same, and in the end made unto him a most joyful promise: to wit, that the seed of the woman should break down the serpent&#39;s head that is, he should destroy the works of the Devil. Which promise, as it was repeated and made more clear from time to time, so was it embraced with joy, and most constantly received of all the faithful, from Adam to Noah, from Noah to Abraham, from Abraham to David, and so forth to the incarnation of Christ Jesus: all (we mean the faithful fathers) under the law did see the joyful days of Christ Jesus, and did rejoice.</div>",
       "guid": "scots-confession:art4",
       "pub_date": "2026-12-21T11:31:27.926404731Z"
+    },
+    {
+      "title": "Second Helvetic Confession Ch.8 Sec.4",
+      "description": "<div style='white-space: pre-wrap;'>Chapter 8: Of Man&#39;s Fall, Sin and the Cause of Sin\nSection 4\n\nORIGINAL SIN\n\nWe therefore acknowledge that there is original sin in all men.</div>",
+      "guid": "second-helvetic-confession:ch8:sec4",
+      "pub_date": "2026-12-22T11:00:08.891448026Z"
     }
   ]
 }
