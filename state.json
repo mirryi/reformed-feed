@@ -50,32 +50,32 @@
         95
       ],
       "positions": {
-        "london-baptist-1689": 22,
-        "waldensian-confession": 2,
-        "athanasian-creed": 0,
-        "canons-of-dort": 13,
-        "chalcedonian-definition": 0,
-        "1695-baptist-catechism": 15,
         "chicago-statement": 3,
-        "belgic-confession": 5,
-        "39-articles": 5,
-        "first-confession-of-basel": 2,
-        "westminster-larger-catechism": 26,
-        "second-helvetic-confession": 38,
         "westminster-shorter-catechism": 14,
-        "95-theses": 13,
-        "puritan-catechism": 11,
-        "scots-confession": 4,
-        "savoy-declaration": 21,
         "heidelberg-catechism": 17,
-        "apostles-creed": 0,
         "irenaeus-rule-of-faith": 0,
+        "1695-baptist-catechism": 15,
+        "london-baptist-1689": 22,
+        "savoy-declaration": 21,
+        "chalcedonian-definition": 0,
+        "39-articles": 5,
+        "nicene-creed": 0,
+        "puritan-catechism": 11,
+        "belgic-confession": 5,
+        "westminster-larger-catechism": 27,
         "westminster-confession": 23,
-        "nicene-creed": 0
+        "waldensian-confession": 2,
+        "canons-of-dort": 13,
+        "apostles-creed": 0,
+        "athanasian-creed": 0,
+        "95-theses": 13,
+        "first-confession-of-basel": 2,
+        "second-helvetic-confession": 38,
+        "scots-confession": 4
       },
       "accumulated": [
         14.0,
-        26.0,
+        27.0,
         17.0,
         15.0,
         11.0,
@@ -97,17 +97,11 @@
         5.0,
         13.0
       ],
-      "turn": 234
+      "turn": 235
     },
-    "last_emitted": "2026-12-22T11:00:08.891202666Z"
+    "last_emitted": "2026-12-23T11:10:58.677754563Z"
   },
   "recent_items": [
-    {
-      "title": "Savoy Declaration Ch.3 Sec.8",
-      "description": "<div style='white-space: pre-wrap;'>Chapter 3: Of God&#39;s Eternal Decree\nSection 8\n\nThe doctrine of this high mystery of predestination is to be handled with special prudence and care, that men attending the will of God revealed in his Word, and yielding obedience thereunto, may, from the certainty of their effectual vocation, be assured of their eternal election. So shall this doctrine afford matter of praise, reverence, and admiration of God; and of humility, diligence, and abundant consolation to all that sincerely obey the gospel.</div>",
-      "guid": "savoy-declaration:ch3:sec8",
-      "pub_date": "2026-12-11T20:28:26.454290474Z"
-    },
     {
       "title": "Westminster Larger Catechism Q26",
       "description": "<div style='white-space: pre-wrap;'>Q26. How is original sin conveyed from our first parents unto their posterity?\n\nA. Original sin is conveyed from our first parents unto their posterity by natural generation, so as all that proceed from them in that way are conceived and born in sin.</div><hr/><div style='white-space: pre-wrap; color: #666;'>Scripture References:\n[1] Ps.51.5, Job.14.4, Job.15.14, John.3.6</div>",
@@ -161,6 +155,12 @@
       "description": "<div style='white-space: pre-wrap;'>Chapter 8: Of Man&#39;s Fall, Sin and the Cause of Sin\nSection 4\n\nORIGINAL SIN\n\nWe therefore acknowledge that there is original sin in all men.</div>",
       "guid": "second-helvetic-confession:ch8:sec4",
       "pub_date": "2026-12-22T11:00:08.891448026Z"
+    },
+    {
+      "title": "Westminster Larger Catechism Q27",
+      "description": "<div style='white-space: pre-wrap;'>Q27. What misery did the fall bring upon mankind?\n\nA. The fall brought upon mankind the loss of communion with God, his displeasure and curse; so as we are by nature children of wrath, bond slaves to Satan, and justly liable to all punishments in this world, and that which is to come.</div><hr/><div style='white-space: pre-wrap; color: #666;'>Scripture References:\n[1] Gen.3.8,Gen.3.10,Gen.3.24\n[2] Eph.2.2-Eph.2.3\n[3] 2Tim.2.26\n[4] Gen.2.17, Lam.3.39, Rom.6.23, Matt.25.41,Matt.25.46,Jude.1.7</div>",
+      "guid": "westminster-larger-catechism:q27",
+      "pub_date": "2026-12-23T11:10:58.678009188Z"
     }
   ]
 }
