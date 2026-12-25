@@ -50,33 +50,33 @@
         95
       ],
       "positions": {
-        "chalcedonian-definition": 0,
+        "39-articles": 5,
+        "london-baptist-1689": 22,
+        "95-theses": 13,
+        "westminster-confession": 23,
+        "chicago-statement": 3,
+        "waldensian-confession": 2,
+        "heidelberg-catechism": 18,
+        "canons-of-dort": 13,
+        "irenaeus-rule-of-faith": 0,
+        "puritan-catechism": 11,
+        "scots-confession": 4,
+        "savoy-declaration": 22,
+        "athanasian-creed": 0,
+        "first-confession-of-basel": 2,
+        "nicene-creed": 0,
         "1695-baptist-catechism": 15,
         "belgic-confession": 5,
-        "heidelberg-catechism": 17,
-        "savoy-declaration": 22,
-        "apostles-creed": 0,
-        "canons-of-dort": 13,
-        "scots-confession": 4,
-        "39-articles": 5,
-        "westminster-confession": 23,
         "westminster-shorter-catechism": 14,
-        "london-baptist-1689": 22,
-        "nicene-creed": 0,
-        "irenaeus-rule-of-faith": 0,
-        "chicago-statement": 3,
         "second-helvetic-confession": 38,
-        "95-theses": 13,
-        "puritan-catechism": 11,
-        "athanasian-creed": 0,
-        "waldensian-confession": 2,
-        "first-confession-of-basel": 2,
-        "westminster-larger-catechism": 27
+        "apostles-creed": 0,
+        "westminster-larger-catechism": 27,
+        "chalcedonian-definition": 0
       },
       "accumulated": [
         14.0,
         27.0,
-        17.0,
+        18.0,
         15.0,
         11.0,
         23.0,
@@ -97,17 +97,11 @@
         5.0,
         13.0
       ],
-      "turn": 236
+      "turn": 237
     },
-    "last_emitted": "2026-12-24T11:11:15.130239843Z"
+    "last_emitted": "2026-12-25T11:20:12.308771889Z"
   },
   "recent_items": [
-    {
-      "title": "Chicago Statement on Biblical Inerrancy Art.3",
-      "description": "<div style='white-space: pre-wrap;'>Article 3: Article III\n\nWE AFFIRM that the written Word in its entirety is revelation given by God.\n\nWE DENY that the Bible is merely a witness to revelation, or only becomes revelation in encounter, or depends on the responses of men for its validity.</div>",
-      "guid": "chicago-statement:art3",
-      "pub_date": "2026-12-13T18:50:52.508800257Z"
-    },
     {
       "title": "Westminster Confession of Faith Ch.4 Sec.2",
       "description": "<div style='white-space: pre-wrap;'>Chapter 4: Of Creation\nSection 2\n\nAfter God had made all other creatures, he created man, male and female,[1] with reasonable and immortal souls,[2] endued with knowledge, righteousness, and true holiness, after his own image,[3] having the law of God written in their hearts,[4] and power to fulfil it;[5] and yet under a possibility of transgressing, being left to the liberty of their own will, which was subject unto change.[6] Beside this law written in their hearts, they received a command not to eat of the tree of the knowledge of good and evil;[7] which while they kept they were happy in their communion with God, and had dominion over the creatures.[8]</div><hr/><div style='white-space: pre-wrap; color: #666;'>Scripture References:\n[1] Gen.1.27\n[3] Gen.1.26, Eph.4.24, Col.3.10\n[2] Gen.2.7, Eccl.12.7, Matt.10.28, Luke.23.43\n[5] Eccl.7.29\n[4] Rom.2.14-Rom.2.15\n[7] Gen.2.17, Gen.3.8-Gen.3.11, Gen.3.23\n[6] Gen.3.6, Eccl.7.29\n[8] Gen.1.26, Gen.1.28</div>",
@@ -161,6 +155,12 @@
       "description": "<div style='white-space: pre-wrap;'>Chapter 4: Of Creation\nSection 1\n\nIt pleased God the Father, Son, and Holy Ghost, for the manifestation of the glory of his eternal power, wisdom, and goodness, in the beginning, to create or make out of nothing the world, and all things therein, whether visible or invisible, in the space of six days, and all very good.</div>",
       "guid": "savoy-declaration:ch4:sec1",
       "pub_date": "2026-12-24T11:11:15.130493741Z"
+    },
+    {
+      "title": "Heidelberg Catechism Q18",
+      "description": "<div style='white-space: pre-wrap;'>Q18. But who is that Mediator who at the same time is true God and a true and righteous man?\n\nA. Our Lord Jesus Christ, whom God made our wisdom, our righteousness and sanctification and redemption (I Corinthians 1:30).</div><hr/><div style='white-space: pre-wrap; color: #666;'>Scripture References:\n[1] Matt.1.21-Matt.1.23, Luke.2.11, 1Tim.2.5, 1Tim.3.16</div>",
+      "guid": "heidelberg-catechism:q18",
+      "pub_date": "2026-12-25T11:20:12.308955692Z"
     }
   ]
 }
