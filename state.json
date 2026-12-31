@@ -50,35 +50,35 @@
         95
       ],
       "positions": {
-        "canons-of-dort": 13,
-        "nicene-creed": 0,
-        "95-theses": 13,
-        "chalcedonian-definition": 0,
-        "39-articles": 6,
-        "puritan-catechism": 11,
-        "westminster-larger-catechism": 27,
-        "1695-baptist-catechism": 16,
-        "london-baptist-1689": 22,
-        "first-confession-of-basel": 2,
-        "belgic-confession": 5,
-        "scots-confession": 4,
-        "savoy-declaration": 22,
-        "heidelberg-catechism": 18,
-        "westminster-shorter-catechism": 15,
-        "second-helvetic-confession": 39,
-        "irenaeus-rule-of-faith": 0,
-        "westminster-confession": 24,
-        "waldensian-confession": 2,
         "athanasian-creed": 0,
+        "apostles-creed": 0,
+        "heidelberg-catechism": 18,
+        "savoy-declaration": 22,
+        "1695-baptist-catechism": 16,
+        "39-articles": 6,
+        "westminster-confession": 24,
+        "second-helvetic-confession": 39,
+        "scots-confession": 4,
+        "london-baptist-1689": 22,
+        "waldensian-confession": 2,
+        "belgic-confession": 5,
+        "irenaeus-rule-of-faith": 0,
+        "westminster-shorter-catechism": 15,
+        "westminster-larger-catechism": 27,
+        "canons-of-dort": 13,
+        "first-confession-of-basel": 2,
         "chicago-statement": 3,
-        "apostles-creed": 0
+        "chalcedonian-definition": 0,
+        "puritan-catechism": 12,
+        "nicene-creed": 0,
+        "95-theses": 13
       },
       "accumulated": [
         15.0,
         27.0,
         18.0,
         16.0,
-        11.0,
+        12.0,
         24.0,
         22.0,
         22.0,
@@ -97,17 +97,11 @@
         6.0,
         13.0
       ],
-      "turn": 242
+      "turn": 243
     },
-    "last_emitted": "2026-12-30T11:34:16.565033089Z"
+    "last_emitted": "2026-12-31T11:57:00.227815892Z"
   },
   "recent_items": [
-    {
-      "title": "Scots Confession Art.4",
-      "description": "<div style='white-space: pre-wrap;'>Article 4: Of the Revelation of the Promise\n\nFor this we constantly believe: that God, after the fearful and horrible defection of man from his obedience, did seek Adam again, call upon him, rebuke his sin, convict him of the same, and in the end made unto him a most joyful promise: to wit, that the seed of the woman should break down the serpent&#39;s head that is, he should destroy the works of the Devil. Which promise, as it was repeated and made more clear from time to time, so was it embraced with joy, and most constantly received of all the faithful, from Adam to Noah, from Noah to Abraham, from Abraham to David, and so forth to the incarnation of Christ Jesus: all (we mean the faithful fathers) under the law did see the joyful days of Christ Jesus, and did rejoice.</div>",
-      "guid": "scots-confession:art4",
-      "pub_date": "2026-12-21T11:31:27.926404731Z"
-    },
     {
       "title": "Second Helvetic Confession Ch.8 Sec.4",
       "description": "<div style='white-space: pre-wrap;'>Chapter 8: Of Man&#39;s Fall, Sin and the Cause of Sin\nSection 4\n\nORIGINAL SIN\n\nWe therefore acknowledge that there is original sin in all men.</div>",
@@ -161,6 +155,12 @@
       "description": "<div style='white-space: pre-wrap;'>Article 6: Of the Sufficiency of the holy Scriptures for salvation.\n\nHoly Scripture containeth all things necessary to salvation: so that\nwhatsoever is not read therein, nor may be proved thereby, is not to be\nrequired of any man, that it should be believed as an article of the\nFaith, or be thought requisite or necessary to salvation. In the name of\nthe holy Scripture we do understand those Canonical Books of the Old and\nNew Testament, of whose authority was never any doubt in the Church.\n\nOf the Names and Number of the Canonical Books\n\nGenesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth,\nThe First Book of Samuel, The Second Book of Samuel, The First Book of\nKings, The Second Book of Kings, The First Book of Chronicles, The Second\nBook of Chronicles, The First Book of Esdras [Ezra], The Second Book of\nEsdras [Nehemiah], The Book of Esther, The Book of Job, The Psalms, The\nProverbs, Ecclesiastes or Preacher, Cantica, or Songs of Solomon, Four\nProphets the greater, Twelve Prophets the less.\n\nAnd the other Books (as Hierome saith) the Church doth read for example of\nlife and instruction of manners; but yet doth it not apply them to\nestablish any doctrine; such are these following:\n\nThe Third Book of Esdras [I Esdras], The Fourth Book of Esdras [II\nEsdras], The Book of Tobias, The Book of Judith, The rest of the Book of\nEsther, The Book of Wisdom, Jesus the Son of Sirach [or Ecclesiasticus],\nBaruch the Prophet, The Song of the Three Children, The Story of Susanna,\nOf Bel and the Dragon, The Prayer of Manasses, The First Book of\nMaccabees, The Second Book of Maccabees.  All the Books of the New\nTestament, as they are commonly received, we do receive, and account them\nCanonical.\n</div>",
       "guid": "39-articles:art6",
       "pub_date": "2026-12-30T11:34:16.565289049Z"
+    },
+    {
+      "title": "Puritan Catechism Q12",
+      "description": "<div style='white-space: pre-wrap;'>Q12. What special act of providence did God exercise toward man in the state wherein he was created?\n\nA. When God had created man, he entered into a covenant of life with him, upon condition of perfect obedience, forbidding him to eat of the tree of the knowledge of good and evil, upon pain of death.</div><hr/><div style='white-space: pre-wrap; color: #666;'>Scripture References:\n[1] Gal.3.12\n[2] Gen.2.17</div>",
+      "guid": "puritan-catechism:q12",
+      "pub_date": "2026-12-31T11:57:00.228099193Z"
     }
   ]
 }
