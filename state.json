@@ -50,32 +50,32 @@
         95
       ],
       "positions": {
-        "athanasian-creed": 0,
-        "apostles-creed": 0,
-        "heidelberg-catechism": 18,
-        "savoy-declaration": 22,
-        "1695-baptist-catechism": 16,
         "39-articles": 6,
+        "scots-confession": 4,
+        "westminster-larger-catechism": 28,
+        "chicago-statement": 3,
+        "athanasian-creed": 0,
+        "heidelberg-catechism": 18,
         "westminster-confession": 24,
         "second-helvetic-confession": 39,
-        "scots-confession": 4,
+        "chalcedonian-definition": 0,
+        "westminster-shorter-catechism": 15,
+        "savoy-declaration": 22,
+        "irenaeus-rule-of-faith": 0,
+        "canons-of-dort": 13,
+        "95-theses": 13,
+        "puritan-catechism": 12,
+        "first-confession-of-basel": 2,
+        "1695-baptist-catechism": 16,
+        "nicene-creed": 0,
         "london-baptist-1689": 22,
         "waldensian-confession": 2,
-        "belgic-confession": 5,
-        "irenaeus-rule-of-faith": 0,
-        "westminster-shorter-catechism": 15,
-        "westminster-larger-catechism": 27,
-        "canons-of-dort": 13,
-        "first-confession-of-basel": 2,
-        "chicago-statement": 3,
-        "chalcedonian-definition": 0,
-        "puritan-catechism": 12,
-        "nicene-creed": 0,
-        "95-theses": 13
+        "apostles-creed": 0,
+        "belgic-confession": 5
       },
       "accumulated": [
         15.0,
-        27.0,
+        28.0,
         18.0,
         16.0,
         12.0,
@@ -97,17 +97,11 @@
         6.0,
         13.0
       ],
-      "turn": 243
+      "turn": 244
     },
-    "last_emitted": "2026-12-31T11:57:00.227815892Z"
+    "last_emitted": "2027-01-01T12:12:02.499983519Z"
   },
   "recent_items": [
-    {
-      "title": "Second Helvetic Confession Ch.8 Sec.4",
-      "description": "<div style='white-space: pre-wrap;'>Chapter 8: Of Man&#39;s Fall, Sin and the Cause of Sin\nSection 4\n\nORIGINAL SIN\n\nWe therefore acknowledge that there is original sin in all men.</div>",
-      "guid": "second-helvetic-confession:ch8:sec4",
-      "pub_date": "2026-12-22T11:00:08.891448026Z"
-    },
     {
       "title": "Westminster Larger Catechism Q27",
       "description": "<div style='white-space: pre-wrap;'>Q27. What misery did the fall bring upon mankind?\n\nA. The fall brought upon mankind the loss of communion with God, his displeasure and curse; so as we are by nature children of wrath, bond slaves to Satan, and justly liable to all punishments in this world, and that which is to come.</div><hr/><div style='white-space: pre-wrap; color: #666;'>Scripture References:\n[1] Gen.3.8,Gen.3.10,Gen.3.24\n[2] Eph.2.2-Eph.2.3\n[3] 2Tim.2.26\n[4] Gen.2.17, Lam.3.39, Rom.6.23, Matt.25.41,Matt.25.46,Jude.1.7</div>",
@@ -161,6 +155,12 @@
       "description": "<div style='white-space: pre-wrap;'>Q12. What special act of providence did God exercise toward man in the state wherein he was created?\n\nA. When God had created man, he entered into a covenant of life with him, upon condition of perfect obedience, forbidding him to eat of the tree of the knowledge of good and evil, upon pain of death.</div><hr/><div style='white-space: pre-wrap; color: #666;'>Scripture References:\n[1] Gal.3.12\n[2] Gen.2.17</div>",
       "guid": "puritan-catechism:q12",
       "pub_date": "2026-12-31T11:57:00.228099193Z"
+    },
+    {
+      "title": "Westminster Larger Catechism Q28",
+      "description": "<div style='white-space: pre-wrap;'>Q28. What are the punishments of sin in this world?\n\nA. The punishments of sin in this world are either inward, as blindness of mind, a reprobate sense, strong delusions, hardness of heart, horror of conscience, and vile affections; or outward, as the curse of God upon the creatures for our sakes, and all other evils that befall us in our bodies, names, estates, relations, and employments; together with death itself.</div><hr/><div style='white-space: pre-wrap; color: #666;'>Scripture References:\n[1] Eph.4.18\n[2] Rom.1.28\n[3] 2Thess.2.11\n[4] Rom.2.5\n[5] Isa.33.14, Gen.4.13, Matt.27.4\n[6] Rom.1.26\n[7] Gen.3.17\n[8] Deut.28.15-Deut.28.18\n[9] Rom.6.21,Rom.6.23</div>",
+      "guid": "westminster-larger-catechism:q28",
+      "pub_date": "2027-01-01T12:12:02.500275984Z"
     }
   ]
 }
