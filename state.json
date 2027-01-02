@@ -50,28 +50,28 @@
         95
       ],
       "positions": {
-        "39-articles": 6,
-        "scots-confession": 4,
-        "westminster-larger-catechism": 28,
-        "chicago-statement": 3,
+        "nicene-creed": 0,
         "athanasian-creed": 0,
-        "heidelberg-catechism": 18,
-        "westminster-confession": 24,
-        "second-helvetic-confession": 39,
+        "belgic-confession": 5,
+        "waldensian-confession": 2,
+        "canons-of-dort": 13,
+        "irenaeus-rule-of-faith": 0,
         "chalcedonian-definition": 0,
         "westminster-shorter-catechism": 15,
-        "savoy-declaration": 22,
-        "irenaeus-rule-of-faith": 0,
-        "canons-of-dort": 13,
-        "95-theses": 13,
-        "puritan-catechism": 12,
+        "scots-confession": 4,
+        "chicago-statement": 3,
         "first-confession-of-basel": 2,
+        "second-helvetic-confession": 39,
+        "westminster-larger-catechism": 28,
+        "39-articles": 6,
         "1695-baptist-catechism": 16,
-        "nicene-creed": 0,
-        "london-baptist-1689": 22,
-        "waldensian-confession": 2,
         "apostles-creed": 0,
-        "belgic-confession": 5
+        "savoy-declaration": 22,
+        "london-baptist-1689": 23,
+        "heidelberg-catechism": 18,
+        "puritan-catechism": 12,
+        "95-theses": 13,
+        "westminster-confession": 24
       },
       "accumulated": [
         15.0,
@@ -80,7 +80,7 @@
         16.0,
         12.0,
         24.0,
-        22.0,
+        23.0,
         22.0,
         13.0,
         39.0,
@@ -97,17 +97,11 @@
         6.0,
         13.0
       ],
-      "turn": 244
+      "turn": 245
     },
-    "last_emitted": "2027-01-01T12:12:02.499983519Z"
+    "last_emitted": "2027-01-02T11:06:08.167550528Z"
   },
   "recent_items": [
-    {
-      "title": "Westminster Larger Catechism Q27",
-      "description": "<div style='white-space: pre-wrap;'>Q27. What misery did the fall bring upon mankind?\n\nA. The fall brought upon mankind the loss of communion with God, his displeasure and curse; so as we are by nature children of wrath, bond slaves to Satan, and justly liable to all punishments in this world, and that which is to come.</div><hr/><div style='white-space: pre-wrap; color: #666;'>Scripture References:\n[1] Gen.3.8,Gen.3.10,Gen.3.24\n[2] Eph.2.2-Eph.2.3\n[3] 2Tim.2.26\n[4] Gen.2.17, Lam.3.39, Rom.6.23, Matt.25.41,Matt.25.46,Jude.1.7</div>",
-      "guid": "westminster-larger-catechism:q27",
-      "pub_date": "2026-12-23T11:10:58.678009188Z"
-    },
     {
       "title": "Savoy Declaration Ch.4 Sec.1",
       "description": "<div style='white-space: pre-wrap;'>Chapter 4: Of Creation\nSection 1\n\nIt pleased God the Father, Son, and Holy Ghost, for the manifestation of the glory of his eternal power, wisdom, and goodness, in the beginning, to create or make out of nothing the world, and all things therein, whether visible or invisible, in the space of six days, and all very good.</div>",
@@ -161,6 +155,12 @@
       "description": "<div style='white-space: pre-wrap;'>Q28. What are the punishments of sin in this world?\n\nA. The punishments of sin in this world are either inward, as blindness of mind, a reprobate sense, strong delusions, hardness of heart, horror of conscience, and vile affections; or outward, as the curse of God upon the creatures for our sakes, and all other evils that befall us in our bodies, names, estates, relations, and employments; together with death itself.</div><hr/><div style='white-space: pre-wrap; color: #666;'>Scripture References:\n[1] Eph.4.18\n[2] Rom.1.28\n[3] 2Thess.2.11\n[4] Rom.2.5\n[5] Isa.33.14, Gen.4.13, Matt.27.4\n[6] Rom.1.26\n[7] Gen.3.17\n[8] Deut.28.15-Deut.28.18\n[9] Rom.6.21,Rom.6.23</div>",
       "guid": "westminster-larger-catechism:q28",
       "pub_date": "2027-01-01T12:12:02.500275984Z"
+    },
+    {
+      "title": "London Baptist Confession of 1689 Ch.4 Sec.3",
+      "description": "<div style='white-space: pre-wrap;'>Chapter 4: Of Creation\nSection 3\n\nBesides the Law written in their hearts, they received a command not to eat of the tree of knowledge of good and evil; which whilst they kept, they were happy in their Communion with God, and had dominion over the Creatures.</div>",
+      "guid": "london-baptist-1689:ch4:sec3",
+      "pub_date": "2027-01-02T11:06:08.167765990Z"
     }
   ]
 }
